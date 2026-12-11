@@ -2,6 +2,17 @@
 
 Proyecto propio que combina firmware para ESP32-S3, un servidor Linux y software en Python.
 
+## Panel para tablet
+![Panel de la casa con clima, escenas y música](dashboard.png)
+
+Clima, escenas y control de Spotify, junto con integración con Home Assistant.
+
+## Centro de control
+![Mapa de arquitectura y estado del sistema](centro-de-control.png)
+
+Estado en vivo de los servicios, con un modelo Qwen local sobre llama.cpp.
+El satélite figura en espera porque todavía falta validarlo en hardware.
+
 ## Firmware del satélite de voz (en desarrollo)
 > Compilado y probado en PC; pendiente de validar en hardware.
 
